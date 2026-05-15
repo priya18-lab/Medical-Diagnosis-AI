@@ -112,6 +112,29 @@ python gradcam.py
 - Heatmap visualization
 
 ---
+## Output
+The model predicts pneumonia from chest X-ray images successfully.
+
+---
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![Home](screenshots/home.png)
+
+### 🔍 Prediction Output - Normal
+![Normal](screenshots/prediction_normal.png)
+
+### 🔍 Prediction Output - Pneumonia
+![Pneumonia](screenshots/prediction_pneumonia.png)
+
+### 🌡 GradCAM Visualization
+![GradCAM](screenshots/gradcam.png)
+
+---
+
+## Conclusion
+This project demonstrates the use of deep learning in medical image diagnosis.
 
 ## Future Improvements
 
